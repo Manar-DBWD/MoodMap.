@@ -29,4 +29,4 @@ Developed website functionality, user authentication, place suggestion features,
 
 Academic Project
 
-Developed as part of the Database & Web Development Diploma
+Developed as part of the Database & Web Development Diploma at Imam Abdulrahman Bin Faisal University.
